@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in WorkspaceZero
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Thanks for reporting an issue! Check existing issues first and add a 👍 reaction if someone already reported it.
+  - type: input
+    id: wz_version
+    attributes:
+      label: WorkspaceZero Version
+      placeholder: "e.g. 1.0.0 (Build 100)"
+    validations:
+      required: true
+  - type: input
+    id: macos_version
+    attributes:
+      label: macOS Version & Mac Chip
+      placeholder: "e.g. macOS 15.2 (M2 Pro) or Intel"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear steps to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: false
