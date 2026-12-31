@@ -8,7 +8,7 @@ Official public feedback, bug tracker, and changelog repository for **[Workspace
 
 ## Install (14-Day Unrestricted Trial)
 
-- **Direct Notarized DMG:** [Download WorkspaceZero v1.0.0](https://workspacezero.app/WorkspaceZero_v1.0.0.dmg) (Apple Silicon & Intel Universal, macOS 14+)
+- **Direct Notarized DMG:** [Download WorkspaceZero v1.0.1](https://workspacezero.app/WorkspaceZero_v1.0.1.dmg) (Apple Silicon & Intel Universal, macOS 14+)
 - **Homebrew Cask:**
   ```bash
   brew install --cask emanoyhl/tap/workspacezero

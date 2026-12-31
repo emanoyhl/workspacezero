@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.0.1 (December 31, 2026)
+- **Light / Dark / Auto Appearance Switcher:** Hover `[ ⚙ ]` on the dock for a quick vertical Sun / Moon / Auto selector (click `[ ⚙ ]` for full Preferences)
+- **Tuned ANSI Color Palettes:** Replaced default indigo-blue and harsh neon-yellow ANSI colors with readable sky blue & warm gold in Dark mode, plus crisp high-contrast inks for Light mode
+- **Subtle Terminal Glass & Custom Canvas Backdrop:** Added airy 90% default terminal translucency (70%–100% slider in Preferences) and optional custom Canvas Backdrop color or wallpaper image
+- **Stronger Offline Trial Protection:** Added macOS Keychain trial-start anchoring, sealed clock-rollback detection, and automatic `refreshTrialClock()` updates on app activation and system wake (still 100% offline with zero telemetry)
+
 ## v1.0.0 (December 5, 2026)
 Initial public commercial release (Apple Silicon + Intel Universal, Developer ID signed & Apple notarized):
 - Infinite spatial canvas with draggable, edge-snapping, freeform-resizable workspace windows
